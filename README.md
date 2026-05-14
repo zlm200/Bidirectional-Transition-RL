@@ -1,6 +1,6 @@
 # Bidirectional co-optimization of transition and subtask policies for long-horizon robotic tasks
 
-⚠️ **Status: Under Review** *This repository contains the official implementation for the manuscript submitted to the Journal of Artificial Intelligence Research (JAIR).* **The complete source code, pre-trained weights, and detailed environment configurations will be made fully public under the MIT License immediately upon the acceptance of the paper.**
+⚠️ **Status**：The complete source code, pre-trained weights, and detailed environment configurations will be made fully public under the MIT License immediately upon the acceptance of the paper.
 
 ---
 
@@ -28,15 +28,3 @@ The upcoming code release is built upon standard and accessible frameworks to en
   * Custom Reinforcement Learning environments built on top of the standard **Gym/Gymnasium API**, tailored for complex bipedal locomotion and robotic arm manipulation tasks.
 
 ---
-
-## 📝 Citation
-
-If you find our methodology useful, please consider citing our work once published:
-
-```bibtex
-@article{zhang2026bidirectional,
-  title={Your Paper Title Here},
-  author={Zhang, Liming and Liu, Yong and others},
-  journal={Submitted to Journal of Artificial Intelligence Research (JAIR)},
-  year={2026}
-}
